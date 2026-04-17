@@ -1,0 +1,104 @@
+/* This is a comment in css */
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+  font-size: xx-large;
+  border-style: solid;
+  border-radius: 12px;
+  border-color: rgb(202, 43, 202);
+  background-color: rgb(242, 213, 242);
+  color: black;
+}
+
+.plan-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.plan {
+  flex: 1 1 30%;
+  margin: 10px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.plan {
+  width: 45%;
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-sizing: border-box;
+  background-color: plum;
+  box-shadow: 0 4px 10px grey;
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.plan:hover {
+  transform: translateY(-4px);
+  background-color: blanchedalmond;
+}
+
+.plan--highlighted {
+  border: 2px solid rgb(202, 43, 202);
+}
+
+.plan__title {
+  color: white;
+  font-size: 32px;
+  margin-top: 1px;
+  margin-bottom: 1px;
+  padding: 1px;
+}
+
+.plan__price {
+  font-size: 28px;
+  color: white;
+}
+
+.plan__price span {
+  font-size: 10px;
+  color: #666;
+}
+
+.plan__features {
+  list-style: none;
+  padding: 10px auto;
+  margin-bottom: 20px;
+}
+
+.plan__feature {
+  margin: 20px;
+  padding: 20px;
+  color: #666;
+}
+
+.plan__button {
+  background-color: purple;
+  font-size: 14px;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.plan__button:hover {
+  background-color: rgb(223, 223, 53);
+}
